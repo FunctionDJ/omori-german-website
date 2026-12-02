@@ -3,21 +3,23 @@
   "private": true,
   "type": "module",
   "version": "0.0.1",
+  "packageManager": "bun@1.4.5",
   "scripts": {
-    "dev": "astro dev",
-    "start": "astro dev",
-    "build": "astro check && astro build",
-    "preview": "astro preview",
-    "astro": "astro"
+    "dev": "bun run astro dev",
+    "start": "bun run dev",
+    "build": "bun run astro check && bun run astro build",
+    "preview": "bun run astro preview",
+    "astro": "bun run --bun ./node_modules/.bin/astro"
   },
   "dependencies": {
-    "@astrojs/check": "^0.3.0",
-    "astro": "^2.10.15",
-    "typescript": "^5.2.2"
+    "astro": "^7.4.14",
+    "swiper": "^14.5.0"
   },
   "devDependencies": {
-    "prettier": "^3.0.3",
-    "prettier-plugin-astro": "^0.12.1"
+    "@astrojs/check": "^0.9.12",
+    "prettier": "^3.10.1",
+    "prettier-plugin-astro": "^1.1.2",
+    "typescript": "^6.0.3"
   },
   "prettier": {
     "plugins": [

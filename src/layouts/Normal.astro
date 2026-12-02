@@ -12,16 +12,8 @@ import Base from "./Base.astro";
 ---
 
 <Base title={title}>
-  <Laptop />
   <Header />
   <slot />
+  <Laptop />
   <Footer />
 </Base>
-
-<style is:global>
-  /* damit der content über dem laptop liegt */
-  /* main {
-    position: relative;
-    z-index: 1;
-  } */
-</style>

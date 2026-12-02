@@ -1,15 +1,28 @@
 <a href="/bitte-komm-zurueck">
-  <img src="/Omori Website 1.gif" />
+  <picture>
+    <source
+      srcset="/omori-laptop-still.webp"
+      media="(prefers-reduced-motion: reduce)"
+    />
+    <img
+      src="/omori-laptop.webp"
+      alt="Bitte komm zurück"
+      width="600"
+      height="524"
+      loading="lazy"
+    />
+  </picture>
 </a>
 
 <style>
   a {
-    position: absolute;
-    bottom: 1rem;
-    left: 1rem;
+    align-self: flex-start;
+    margin: 0 1rem 0.5rem;
   }
 
   img {
-    width: min(300px, 50vw);
+    display: block;
+    width: clamp(112px, 20vw, 300px);
+    height: auto;
   }
 </style>

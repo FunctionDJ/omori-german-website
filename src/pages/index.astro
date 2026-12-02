@@ -6,7 +6,7 @@ import Normal from "../layouts/Normal.astro";
 <Normal title="Omori Deutsche Übersetzung">
   <main>
     <div class="iframe-responsive-fix">
-      <iframe
+      <!-- <iframe
         width="640"
         height="480"
         src="https://www.youtube-nocookie.com/embed/qzKaTmjNalY?si=ZgKZhsvIJyJgJCPE"
@@ -14,9 +14,9 @@ import Normal from "../layouts/Normal.astro";
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         allowfullscreen
       >
-      </iframe>
+      </iframe> -->
     </div>
-    <Button href="/download">herunterladen</Button>
+    <Button href="https://mods.one/mod/omorigerman">herunterladen</Button>
   </main>
 </Normal>
 
@@ -24,8 +24,7 @@ import Normal from "../layouts/Normal.astro";
   main {
     margin: 0 auto;
     padding: 1rem;
-    width: 800px;
-    max-width: 100vw;
+    width: min(100%, 800px);
     color: white;
     font-size: 20px;
     line-height: 1.6;
@@ -49,6 +48,10 @@ import Normal from "../layouts/Normal.astro";
     width: 100%;
 
     margin-bottom: 1rem;
+  }
+
+  .iframe-responsive-fix:not(:has(iframe)) {
+    display: none;
   }
 
   /* fix für responsive iframe */

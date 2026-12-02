@@ -1,15 +1,39 @@
 <footer>
-  <a href="https://youtube.com">
-    <img src="/youtube.png" />
+  <a href="https://www.youtube.com/@OmoriGermany">
+    <img
+      src="/youtube.png"
+      alt="YouTube"
+      width="222"
+      height="151"
+      loading="lazy"
+    />
   </a>
-  <a href="https://discord.com">
-    <img src="/discord.png" />
+  <a href="https://discord.gg/nYpzUDj2Bw">
+    <img
+      src="/discord.png"
+      alt="Discord"
+      width="222"
+      height="151"
+      loading="lazy"
+    />
   </a>
   <a href="https://twitter.com/OMORI_GERMAN">
-    <img src="/twitter.png" />
+    <img
+      src="/twitter.png"
+      alt="Twitter"
+      width="222"
+      height="150"
+      loading="lazy"
+    />
   </a>
-  <a href="https://mods.one/">
-    <img src="/mods-dot-one.png" />
+  <a href="https://mods.one/mod/omorigerman">
+    <img
+      src="/mods-dot-one.png"
+      alt="Mods.one"
+      width="222"
+      height="151"
+      loading="lazy"
+    />
   </a>
 </footer>
 
@@ -17,18 +41,20 @@
   footer {
     padding: 0.5rem;
     border-top: 0.1rem solid white;
-    /* background: black; */
     display: flex;
     justify-content: center;
-    z-index: 1;
     gap: min(5vw, 1rem);
   }
 
   img {
     width: min(15vw, 4rem);
+    height: auto;
   }
 
   a {
-    display: flex; /* entfernt platz unter <img> */
+    display: grid;
+    place-items: center;
+    min-width: 44px;
+    min-height: 44px;
   }
 </style>
