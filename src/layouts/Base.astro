@@ -4,16 +4,25 @@ interface Props {
 }
 
 const { title } = Astro.props;
+const description =
+  "Spiele OMORI auf Deutsch mit der Fan-Übersetzung. Hier findest du den Download, Screenshots und Antworten auf häufige Fragen.";
+const pageUrl = new URL(Astro.url.pathname, Astro.site);
+const previewImage = new URL("/omori-german-discord-logo.webp", Astro.site);
 ---
 
 <!doctype html>
 <html lang="de">
   <head>
     <meta charset="UTF-8" />
-    <!-- <meta name="description" content="Astro description" /> -->
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content={Astro.generator} />
     <title>{title}</title>
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={pageUrl.href} />
+    <meta property="og:image" content={previewImage.href} />
+    <meta property="og:image:alt" content="OMORI-Figur vor der deutschen Flagge" />
   </head>
   <body>
     <slot />
