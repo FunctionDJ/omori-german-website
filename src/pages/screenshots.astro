@@ -1,6 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import screenshot from "../assets/dUwwWqB.png";
+import ConstructionNotice from "../components/ConstructionNotice.astro";
 import Normal from "../layouts/Normal.astro";
 
 import "swiper/css";
@@ -12,6 +13,7 @@ const screenshots = [screenshot, screenshot, screenshot];
 
 <Normal title="Screenshots">
   <main>
+    <ConstructionNotice />
     <section class="swiper" aria-label="Screenshots">
       <div class="swiper-wrapper">
         {screenshots.map((image, index) => (
